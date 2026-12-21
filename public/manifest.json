@@ -1,21 +1,26 @@
 {
+  "id": "com.campusspark.app",
   "name": "CampusSpark",
   "short_name": "CampusSpark",
   "start_url": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#FF4B6E",
   "description": "College dating app for campus students",
+  "categories": ["social", "dating", "lifestyle"],
   "icons": [
     {
       "src": "/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
       "src": "/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
