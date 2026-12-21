@@ -1160,6 +1160,9 @@ export default function App() {
                 <span className="text-xl font-extrabold tracking-tight text-zinc-900 dark:text-white">
                   Campus<span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-violet-600">Spark</span>
                 </span>
+                <p className="mt-6 text-center text-xs text-gray-400">
+  Made with ❤️ by <span className="font-semibold text-white">Mangesh </span>
+</p>
               </div>
               <button
                 onClick={() => setDarkMode(!darkMode)}
