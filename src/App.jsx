@@ -1160,8 +1160,8 @@ export default function App() {
                 <span className="text-xl font-extrabold tracking-tight text-zinc-900 dark:text-white">
                   Campus<span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-violet-600">Spark</span>
                 </span>
-                <p className="fixed bottom-4 left-0 right-0 text-center text-xs text-gray-400 z-10 pointer-events-none">
-  Made with  by <span className="font-semibold text-white">Mangesh</span>
+               <p className="fixed bottom-4 left-0 right-0 text-center text-xs text-gray-500 dark:text-gray-400 z-10 pointer-events-none">
+  Made with  by <span className="font-semibold text-gray-900 dark:text-white">Mangesh</span>
 </p>
               </div>
               <button
