@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.campusspark_okvv.twa",
+        "sha256_cert_fingerprints": ["09:7F:ED:7A:6B:9C:00:DF:F1:B5:2B:42:02:D8:38:C1:7F:12:A0:26:B7:E9:B8:AD:8D:1E:2C:1B:80:34:89:3A"]
+      }
+    }]
